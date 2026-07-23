@@ -1,5 +1,10 @@
 # Student Budget Tracker
 
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![Status](https://img.shields.io/badge/Status-Completed-success?style=for-the-badge)
+![OOP](https://img.shields.io/badge/OOP-Java-blue?style=for-the-badge)
+![File I/O](https://img.shields.io/badge/File%20Persistence-Implemented-success?style=for-the-badge)
+
 A Java-based console application designed to help students manage personal finances by tracking income, expenses, and monthly budgets. The system applies Object-Oriented Programming (OOP), Java Collections, and File I/O to simulate a simple real-world budgeting tool.
 
 ---
@@ -122,7 +127,7 @@ Exit
 
 ---
 
-## 📊 Financial Logic
+##  Financial Logic
 
 ### Income
 - Positive values
